@@ -1,0 +1,44 @@
+# Archivos generales
+HELP.md
+
+# Carpetas generadas por compilación
+target/
+bin/
+build/
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+### STS (Spring Tool Suite) ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Archivos temporales
+*.log
+*.tmp
+*.class
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
